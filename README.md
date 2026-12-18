@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/angular/angular-data-table-component/angular-22/)** | **[Live examples](https://alexandro.net/docs/angular/angular-data-table-component/angular-22/?docs_embed=1)** | **[Example source](https://alexandro.net/docs/angular/angular-data-table-component/angular-22/source/?docs_embed=1)** | **[Angular table guide](https://alexandro.net/docs/guides/angular-table/)** | **[npm](https://www.npmjs.com/package/@stackline/angular-data-table-component)** | **[Issues](https://github.com/alexandroit/angular-data-table-component/issues)** | **[Repository](https://github.com/alexandroit/angular-data-table-component)**
 
-**Current package version:** `22.2.0`
+**Current package version:** `22.2.1`
 
 ---
+
+## What's new in 22.2.1
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `css-what` 8.1.0 (CVE-2026-141401), `vite` 8.4.4 (CVE-2026-140097).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 6).
 
 ## Why this package?
 
@@ -22,7 +30,7 @@
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/angular-data-table-component@22.2.0` |
+| Package | `@stackline/angular-data-table-component@22.2.1` |
 | Peer: `@angular/common` | `>=22.0.0 <23.0.0` |
 | Peer: `@angular/core` | `>=22.0.0 <23.0.0` |
 | Runtime dependencies | `tslib` |

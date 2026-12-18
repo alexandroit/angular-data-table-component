@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/angular/angular-data-table-component/angular-22/)** | **[Live examples](https://alexandro.net/docs/angular/angular-data-table-component/angular-22/?docs_embed=1)** | **[Example source](https://alexandro.net/docs/angular/angular-data-table-component/angular-22/source/?docs_embed=1)** | **[Angular table guide](https://alexandro.net/docs/guides/angular-table/)** | **[npm](https://www.npmjs.com/package/@stackline/angular-data-table-component)** | **[Issues](https://github.com/alexandroit/angular-data-table-component/issues)** | **[Repository](https://github.com/alexandroit/angular-data-table-component)**
 
-**Current package version:** `22.2.0`
+**Current package version:** `22.2.1`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/angular-data-table-component@22.2.0` |
+| Package | `@stackline/angular-data-table-component@22.2.1` |
 | Peer: `@angular/common` | `>=22.0.0 <23.0.0` |
 | Peer: `@angular/core` | `>=22.0.0 <23.0.0` |
 | Runtime dependencies | `tslib` |
